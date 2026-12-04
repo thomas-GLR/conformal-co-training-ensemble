@@ -1,4 +1,7 @@
-torch~=2.5.1
+# PyPI only ships CPU torch for Windows: take the CUDA 12.4 build from the PyTorch index.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1+cu124; sys_platform == "win32"
+torch~=2.5.1; sys_platform != "win32"
 torchmetrics~=1.9.0
 numpy~=2.4.6
 pandas~=2.3.3

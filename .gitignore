@@ -3,3 +3,7 @@
 .env
 .env.*
 __pycache__/
+/outputs
+/checkpoints
+/scania_cache
+/scania_backbone_models
